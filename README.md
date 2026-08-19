@@ -169,13 +169,8 @@ Following the computation for these features, all of them are shifted 3 through 
             └── build_features.py
 ```
 
-## License
 
-MIT License
-
-Copyright (c) 2020 Cristian Perez Jensen
-
-## Repository Maintainer
+## Repository 
 
 Ajay Verma
 
